@@ -3,7 +3,7 @@ layout: project
 title: "Hackathons"
 description: "An ongoing collection of hackathons - competing, and now judging as CompSoc Secretary. Projects range from behaviour-cloning a Mario Kart driver to mapping crime and deprivation data across the UK."
 date: 2026-11-28
-tags: ["Python", "Hackathon", "TensorFlow", "Deep Learning", "Data Science", "pandas"]
+tags: ["Hackathon"]
 icon: "⚡"
 status: "Ongoing"
 featured: false
