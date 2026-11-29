@@ -1,6 +1,6 @@
 # _data/cfi.yml
 # CFI courses completed towards the FMVA (Financial Modeling & Valuation Analyst).
-# To add one: drop the PDF into assets/files/certificates/cfi/ and add an entry below.
+# To add one: drop the PDF into assets/files/certificates/cfi/ and add an entry at the END (keep completion order).
 courses:
   - name: "Financial Analysis Fundamentals"
     date: 2026-10-15
@@ -70,3 +70,7 @@ courses:
     date: 2026-11-29
     credential_id: "201933263"
     file: "/assets/files/certificates/cfi/communication-and-presentation-skills-for-finance-professionals.pdf"
+  - name: "Strategic Problem Solving"
+    date: 2026-11-29
+    credential_id: "201950382"
+    file: "/assets/files/certificates/cfi/strategic-problem-solving.pdf"

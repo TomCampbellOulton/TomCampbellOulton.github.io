@@ -5,7 +5,7 @@
 # category     : used by the filter buttons on the certs page
 - name:        "Financial Modeling & Valuation Analyst (FMVA)"
   issuer:      "Corporate Finance Institute (CFI)"
-  date:        "In progress"
+  date:        "Final exam remaining"
   badge_color: "#2D8C73"
   category:    "Finance"
   icon:        "💹"
@@ -13,7 +13,8 @@
   courses:     "cfi"                   # pulls the course list from _data/cfi.yml
   page:        "/certifications/cfi/"
   description: >
-    Working towards CFI's FMVA certification, covering financial statement
+    All required FMVA courses are complete, including three electives.
+    Only the final exam remains. The courses cover financial statement
     analysis, 3-statement modelling, DCF and comparable valuation,
     forecasting, and scenario analysis.
 
