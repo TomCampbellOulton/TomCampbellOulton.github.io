@@ -50,6 +50,8 @@
   icon:      "🖥️"
   description: >
     Secretary of the University of Liverpool's Computer Science Society.
+  highlights:
+    - "Judged a hackathon on behalf of CompSoc (November 2026)"
   tech: ["Leadership", "Organisation", "Communication"]
 
 - company:   "KentMapsOnline"

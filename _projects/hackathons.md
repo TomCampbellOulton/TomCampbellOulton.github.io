@@ -1,11 +1,11 @@
 ---
 layout: project
 title: "Hackathons"
-description: "Projects built under time pressure at hackathons and competitions - from behaviour-cloning a Mario Kart driver to mapping crime and deprivation data across the UK."
-date: 2026-02-01
+description: "An ongoing collection of hackathons - competing, and now judging as CompSoc Secretary. Projects range from behaviour-cloning a Mario Kart driver to mapping crime and deprivation data across the UK."
+date: 2026-11-28
 tags: ["Python", "Hackathon", "TensorFlow", "Deep Learning", "Data Science", "pandas"]
 icon: "⚡"
-status: "Completed"
+status: "Ongoing"
 featured: false
 links:
   - label: "Mario Kart Repository"
@@ -14,7 +14,19 @@ links:
     url: "https://github.com/TomCampbellOulton/NextGen-HomeHack"
 ---
 
-{% comment %}TODO: add event names, dates and results for each hackathon{% endcomment %}
+{% comment %}TODO: add event names, dates and results for each hackathon (including the one judged on 28 Nov 2026){% endcomment %}
+
+I've attended a lot of hackathons, and they earned me the **Liverpool Advantage Award: Networking Confidence with Industry Experts** ([see Certifications]({{ site.baseurl }}/certifications/)). I'm still taking part, and I've now judged one too.
+
+## Hackathon Judge
+
+**Judge, as Secretary of the Computer Science Society (CompSoc)** · 28 November 2026
+
+I judged teams' projects at a hackathon, representing CompSoc as its Secretary.
+
+---
+
+Here are a couple of the projects I've built at hackathons.
 
 ## Mario Kart - Behaviour Cloning
 

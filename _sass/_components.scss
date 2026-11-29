@@ -366,6 +366,7 @@
 
     &.completed   { color: var(--accent-2);   background: var(--accent-2-dim);   border-color: rgba(74,124,89,0.2); }
     &.in-progress { color: var(--accent-gold); background: rgba(217,119,6,0.1);   border-color: rgba(217,119,6,0.2); }
+    &.ongoing     { color: var(--accent);      background: var(--accent-dim);     border-color: rgba(42,95,168,0.2); }
   }
 
   &__body {
