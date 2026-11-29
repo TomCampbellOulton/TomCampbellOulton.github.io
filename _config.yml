@@ -1,12 +1,12 @@
 # ================================================================
-#  PORTFOLIO CONFIG - edit all placeholder values before deploying
+#  PORTFOLIO CONFIG
 # ================================================================
 
 title:        "Tom Campbell-Oulton"
 tagline:      "CS & AI Student"
 description:  "Third-year Computer Science & Artificial Intelligence student building thoughtful things at the intersection of code and intelligence."
-baseurl:      ""           # Leave "" for username.github.io root deploy
-url:          "https://tomcampbelloulton.github.io"
+baseurl:      ""
+url:          "https://tomcampbelloulton.co.uk"
 
 # -- Author details -----------------------------------------------
 author:
@@ -18,8 +18,9 @@ author:
   location:    "Canterbury, UK"
   university:  "University of Liverpool"
   degree:      "BSc Computer Science with Artificial Intelligence"
-  year:        "2nd Year"
-  cv:          "/assets/files/cv.pdf"   # drop your CV PDF here
+  year:        "3rd Year"
+  # cv:        "/assets/files/cv.pdf"   # uncomment to show CV links again
+  # photo:     "/assets/images/headshot.jpg"   # uncomment once headshot.jpg is in assets/images
   bio_short:   "I build things that learn."
   available:   true                      # toggles 'Open to opportunities' badge
 

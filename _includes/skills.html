@@ -1,0 +1,23 @@
+<div class="skill-groups">
+  {% for cat in site.data.skills.categories %}
+    <div class="skill-group reveal">
+      <h3 class="skill-group__title"><span aria-hidden="true">{{ cat.icon }}</span> {{ cat.name }}</h3>
+      <ul class="skill-chips">
+        {% for skill in cat.skills %}
+          <li class="skill-chip{% if skill.note %} skill-chip--noted{% endif %}">
+            {% if skill.icon %}
+              <i class="{{ skill.icon }} colored" aria-hidden="true"></i>
+            {% else %}
+              <span class="skill-chip__mono" aria-hidden="true">{{ skill.name | slice: 0 }}</span>
+            {% endif %}
+            {{ skill.name }}
+            {% if skill.note %}<span class="skill-chip__note">{{ skill.note }}*</span>{% endif %}
+          </li>
+        {% endfor %}
+      </ul>
+      {% if cat.footnote %}
+        <p class="skill-group__footnote">* {{ cat.footnote }}</p>
+      {% endif %}
+    </div>
+  {% endfor %}
+</div>

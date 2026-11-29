@@ -2,7 +2,7 @@
 layout: project
 title: "University Timetable → Google Calendar"
 description: "A web scraper that converts the University of Liverpool's timetable portal into a Google Calendar-compatible CSV - one import and your whole timetable is there."
-date: 2026-01-01
+date: 2026-02-01
 tags: ["Python", "Web Scraping", "Automation", "Playwright"]
 icon: "📅"
 status: "Completed"

@@ -1,5 +1,5 @@
 // ================================================================
-//  MAIN.JS  -  theme · nav · typing · reveal · skills · filters
+//  MAIN.JS  -  theme · nav · typing · reveal · filters
 // ================================================================
 
 'use strict';
@@ -119,51 +119,6 @@ const Reveal = (() => {
   return { init };
 })();
 
-// -- Skill bars ----------------------------------------------------
-const Skills = (() => {
-  const tabsEl   = document.querySelector('.skill-tabs');
-  const panels   = [...document.querySelectorAll('.skill-panel')];
-  const animated = new Set();
-
-  const fill = panel => {
-    if (animated.has(panel)) return;
-    animated.add(panel);
-    panel.querySelectorAll('.skill-item__bar').forEach(bar => {
-      requestAnimationFrame(() => { bar.style.width = (bar.dataset.level || 0) + '%'; });
-    });
-  };
-
-  const show = name => {
-    panels.forEach(p => {
-      const on = p.dataset.tab === name;
-      p.classList.toggle('active', on);
-      if (on) fill(p);
-    });
-    tabsEl?.querySelectorAll('.skill-tab').forEach(t =>
-      t.classList.toggle('active', t.dataset.tab === name)
-    );
-  };
-
-  const init = () => {
-    if (!tabsEl) return;
-    tabsEl.addEventListener('click', e => {
-      const tab = e.target.closest('.skill-tab');
-      if (tab) show(tab.dataset.tab);
-    });
-
-    // Animate first visible panel on scroll
-    const first = document.querySelector('.skill-panel.active');
-    if (first) {
-      const o = new IntersectionObserver(([entry]) => {
-        if (entry.isIntersecting) { fill(first); o.disconnect(); }
-      }, { threshold: 0.25 });
-      o.observe(first);
-    }
-  };
-
-  return { init };
-})();
-
 // -- Generic filter (projects + certs) ----------------------------
 const Filter = (() => {
   const setup = (gridSel, wrapSel, btnSel, key = 'tags') => {
@@ -188,7 +143,7 @@ const Filter = (() => {
 
   const init = () => {
     setup('.projects-grid', '.project-card-wrap', '.projects-filter .filter-btn', 'tags');
-    setup('.certs-grid',    '.cert-card-wrap',    '.certs-filter .filter-btn',    'category');
+    setup('.certs-grid',    '.cert-card-wrap',    '.certs-filter button',      'category');
   };
 
   return { init };
@@ -215,7 +170,6 @@ document.addEventListener('DOMContentLoaded', () => {
   Theme.init();
   Nav.init();
   Reveal.init();
-  Skills.init();
   Filter.init();
   Anchors.init();
 

@@ -3,6 +3,20 @@
 # badge_color  : hex used for the left accent stripe on each card
 # verify_url   : link to official credential - leave blank if none
 # category     : used by the filter buttons on the certs page
+- name:        "Financial Modeling & Valuation Analyst (FMVA)"
+  issuer:      "Corporate Finance Institute (CFI)"
+  date:        "In progress"
+  badge_color: "#2D8C73"
+  category:    "Finance"
+  icon:        "💹"
+  status:      "Work in Progress"
+  courses:     "cfi"                   # pulls the course list from _data/cfi.yml
+  page:        "/certifications/cfi/"
+  description: >
+    Working towards CFI's FMVA certification, covering financial statement
+    analysis, 3-statement modelling, DCF and comparable valuation,
+    forecasting, and scenario analysis.
+
 - name:        "Duke of Edinburgh Gold Award"
   issuer:      "The Duke of Edinburgh's Award"
   date:        "Sep 2023"

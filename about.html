@@ -47,9 +47,15 @@ permalink: /about/
           or finding elegant algorithmic solutions.
         </p>
         <p>
-          Outside of coursework I am the Secretary of CompSoc and frequently attend hackathons,
-          contribute to open source projects, and work on personal builds that
-          scratch whatever itch I have that week. I believe the best engineers
+          I'm a Software and Data Science Intern at <a href="{{ site.baseurl }}/experience/vec/">VEC</a>,
+          where I build smart glasses applications and run local LLM infrastructure.
+          My final year project attributes AI-generated text to the model that wrote it,
+          using LLMs I build and pretrain from scratch.
+        </p>
+        <p>
+          Outside of coursework I'm the Secretary of CompSoc and an Investment Research
+          Analyst (technology sector) for Mersey Student Capital. I attend hackathons and
+          work on personal builds that scratch whatever itch I have that week. I believe the best engineers
           are curious generalists with deep specialist knowledge, so I try to
           keep learning broadly while going deep on AI &amp; ML.
         </p>
@@ -161,37 +167,21 @@ permalink: /about/
         <h2 class="section-title reveal delay-1">Experience</h2>
 
         <div class="timeline" style="margin-top:2rem;">
-          {% for job in site.data.experience %}
-            <div class="timeline-item {% if job.current %}current{% endif %} reveal">
-              <div class="timeline-item__header">
-                <span class="timeline-item__org">{{ job.company }}</span>
-                <span class="timeline-item__period">{{ job.period }}</span>
-              </div>
-              <p class="timeline-item__role">
-                {{ job.role }}
-                <span class="type-pill {{ job.type }}">{{ job.type | capitalize }}</span>
-              </p>
-              <p class="timeline-item__meta">{{ job.icon }} {{ job.location }}</p>
-              <p class="timeline-item__desc">{{ job.description }}</p>
-
-              {% if job.highlights %}
-                <ul class="timeline-item__highlights">
-                  {% for h in job.highlights %}
-                    <li>{{ h }}</li>
-                  {% endfor %}
-                </ul>
-              {% endif %}
-
-              {% if job.tech %}
-                <div class="timeline-item__chips">
-                  {% for t in job.tech %}
-                    <span class="tag">{{ t }}</span>
-                  {% endfor %}
-                </div>
-              {% endif %}
-            </div>
+          {% assign main_roles = site.data.experience | where_exp: "j", "j.type != 'volunteer'" %}
+          {% for job in main_roles %}
+            {% include experience-item.html job=job %}
           {% endfor %}
         </div>
+
+        {% assign volunteering = site.data.experience | where: "type", "volunteer" %}
+        {% if volunteering.size > 0 %}
+          <h3 class="timeline-subheading reveal">Volunteering</h3>
+          <div class="timeline">
+            {% for job in volunteering %}
+              {% include experience-item.html job=job compact=true %}
+            {% endfor %}
+          </div>
+        {% endif %}
       </div>
 
     </div>
@@ -207,41 +197,7 @@ permalink: /about/
       <h2 class="section-title reveal delay-1" id="skills-heading-about">Skills &amp; Technologies</h2>
     </div>
 
-    <div class="skill-tabs reveal delay-2">
-      {% for cat in site.data.skills.categories %}
-        <button class="skill-tab {% if forloop.first %}active{% endif %}"
-                data-tab="{{ cat.name }}"
-                aria-controls="about-skills-{{ cat.name | slugify }}"
-                aria-selected="{% if forloop.first %}true{% else %}false{% endif %}">
-          {{ cat.icon }} {{ cat.name }}
-        </button>
-      {% endfor %}
-    </div>
-
-    {% for cat in site.data.skills.categories %}
-      <div class="skill-panel {% if forloop.first %}active{% endif %}"
-           data-tab="{{ cat.name }}"
-           id="about-skills-{{ cat.name | slugify }}"
-           role="tabpanel">
-        {% for skill in cat.skills %}
-          <div class="skill-item reveal">
-            <div class="skill-item__header">
-              <span class="skill-item__name">
-                <i class="{{ skill.icon }} colored" aria-hidden="true"></i>
-                {{ skill.name }}
-              </span>
-              <span class="skill-item__pct">{{ skill.level }}%</span>
-            </div>
-            <div class="skill-item__track">
-              <div class="skill-item__bar" data-level="{{ skill.level }}"
-                   role="progressbar"
-                   aria-valuenow="{{ skill.level }}" aria-valuemin="0" aria-valuemax="100"
-                   aria-label="{{ skill.name }} proficiency {{ skill.level }}%"></div>
-            </div>
-          </div>
-        {% endfor %}
-      </div>
-    {% endfor %}
+    {% include skills.html %}
 
   </div>
 </section>

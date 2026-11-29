@@ -6,8 +6,9 @@ date: 2025-03-01
 tags: ["Python", "PyTorch", "Adversarial ML", "AI"]
 icon: "⚔️"
 status: "Completed"
-featured: false
+featured: true
 github: "https://github.com/tomcampbelloulton/Adversarial-Attack"
+featured_order: 3
 ---
 
 ## Overview

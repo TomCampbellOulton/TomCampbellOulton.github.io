@@ -7,8 +7,7 @@ tags: ["JavaScript", "Game Development", "HTML5", "CSS3"]
 icon: "🚢"
 status: "Completed"
 featured: false
-github: "https://github.com/tomcampbelloulton/Submarine-Hunter-Game"
-demo: "https://tomcampbelloulton.github.io/Submarine-Hunter/"
+private_note: "Built for a university assignment - code and demo are not public"
 ---
 
 ## Overview

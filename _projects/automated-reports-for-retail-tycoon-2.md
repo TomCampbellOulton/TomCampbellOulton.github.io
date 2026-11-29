@@ -2,7 +2,7 @@
 layout: project
 title: "Automated Reports - Retail Tycoon 2"
 description: "A screen-reading monitor for the Roblox game Retail Tycoon 2 that emails you hourly sales reports while you're away from the game."
-date: 2025-01-01
+date: 2022-04-01
 tags: ["Python", "OCR", "Automation", "Game Tools"]
 icon: "🎮"
 status: "Completed"

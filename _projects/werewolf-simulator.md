@@ -2,7 +2,7 @@
 layout: project
 title: "Werewolf Simulator"
 description: "A Monte Carlo simulation of the social deduction game Werewolf, verifying the counterintuitive result that the informed minority (werewolves) consistently wins."
-date: 2024-01-01
+date: 2024-02-01
 tags: ["Python", "Simulation", "matplotlib", "Data Science"]
 icon: "🐺"
 status: "Completed"

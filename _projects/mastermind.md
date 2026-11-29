@@ -6,7 +6,7 @@ date: 2023-06-01
 tags: ["Python", "Pygame", "Game Dev"]
 icon: "🎯"
 status: "Completed"
-featured: true
+featured: false
 github: "https://github.com/tomcampbelloulton/MasterMind-WIth-Pygame-In-Python"
 youtube: "6jmVLKYxR3g"
 ---

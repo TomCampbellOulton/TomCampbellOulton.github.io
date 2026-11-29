@@ -8,6 +8,7 @@ icon: "📈"
 status: "Completed"
 featured: true
 github: "https://github.com/TomCampbellOulton/Team45"
+featured_order: 4
 ---
 
 ## Overview

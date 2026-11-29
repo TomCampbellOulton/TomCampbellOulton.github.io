@@ -129,10 +129,26 @@ strong { color: var(--text-primary); }
 
 // -- Markdown page content -----------------------------------------
 .page-content {
-  h2 { margin: 2rem 0 0.75rem; }
+  h2 { margin: 2.5rem 0 0.75rem; font-size: clamp(1.4rem, 2.6vw, 1.85rem); }
   h3 { margin: 1.5rem 0 0.5rem; }
   p  { margin-bottom: 1rem; }
   ul, ol { margin-bottom: 1rem; li { margin-bottom: 0.3rem; } }
+
+  blockquote {
+    margin: 1.25rem 0 1.5rem;
+    padding: 1rem 1.25rem;
+    border-left: 3px solid var(--accent);
+    border-radius: 0 var(--radius) var(--radius) 0;
+    background: var(--accent-dim);
+    p { margin-bottom: 0.6rem; color: var(--text-primary); }
+    p:last-child { margin-bottom: 0; }
+  }
+
+  hr {
+    border: 0;
+    border-top: 1px solid var(--border);
+    margin: 2.5rem 0;
+  }
 
   // Syntax highlight theming (rouge)
   .highlight {

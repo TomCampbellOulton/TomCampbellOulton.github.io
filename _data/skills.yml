@@ -1,57 +1,62 @@
 # _data/skills.yml
 # ================================================================
-# level: 0–100 (rendered as progress bar)
+# icon : devicon class (https://devicon.dev) - leave out if none exists
+# note : optional short label shown on the chip (explained by `footnote`)
+# ================================================================
 
 categories:
   - name: "Languages"
     icon: "💻"
     skills:
-      - { name: "MYSQL",       level: 100, icon: "devicon-mysql-plain" }
-      - { name: "Python",      level: 95, icon: "devicon-python-plain" }
-      - { name: "Kotlin",      level: 90, icon: "devicon-python-plain" }
-      - { name: "Java",        level: 86, icon: "devicon-php-plain" }
-      - { name: "Haskell",     level: 82, icon: "devicon-php-plain" }
-      - { name: "PHP",         level: 85, icon: "devicon-php-plain" }
-      - { name: "JavaScript",  level: 80, icon: "devicon-javascript-plain" }
-      - { name: "HTML/CSS",    level: 75, icon: "devicon-html5-plain" }
-      - { name: "C++",         level: 70, icon: "devicon-github-original" }
-      - { name: "AutoHotkey",  level: 60, icon: "devicon-github-original" }
+      - { name: "Python",     icon: "devicon-python-plain" }
+      - { name: "Kotlin",     icon: "devicon-kotlin-plain" }
+      - { name: "Java",       icon: "devicon-java-plain" }
+      - { name: "Haskell",    icon: "devicon-haskell-plain" }
+      - { name: "SQL / MySQL", icon: "devicon-mysql-plain" }
+      - { name: "PHP",        icon: "devicon-php-plain" }
+      - { name: "JavaScript", icon: "devicon-javascript-plain" }
+      - { name: "HTML",       icon: "devicon-html5-plain" }
+      - { name: "CSS",        icon: "devicon-css3-plain" }
+      - { name: "C++",        icon: "devicon-cplusplus-plain" }
+      - { name: "AutoHotkey" }
+      - { name: "Rust",       icon: "devicon-rust-plain", note: "AI-written" }
+    footnote: "I wrote all of my code in these languages by hand, except Rust. I've used Rust in projects, but that code was written by AI and I don't know Rust myself."
 
   - name: "AI & ML"
     icon: "🤖"
     skills:
-      - { name: "PyTorch",      level: 80, icon: "devicon-pytorch-original" }
-      - { name: "TensorFlow",   level: 80, icon: "devicon-tensorflow-original" }
-      - { name: "scikit-learn", level: 75, icon: "devicon-scikitlearn-plain" }
-      - { name: "Pandas",       level: 85, icon: "devicon-pandas-original" }
-      - { name: "NumPy",        level: 85, icon: "devicon-numpy-original" }
-      - { name: "matplotlib",   level: 70, icon: "devicon-matplotlib-plain" }
-      - { name: "langgraph",    level: 70, icon: "devicon-langgraph-plain" }
-      - { name: "llama cpp",    level: 70, icon: "devicon-llamacpp-plain" }
-      - { name: "lm studio",    level: 70, icon: "devicon-lmstudio-plain" }
-      - { name: "vLLM",         level: 70, icon: "devicon-vllm-plain" }
-      - { name: "llama cpp",    level: 70, icon: "devicon-llamacpp-plain" }
+      - { name: "PyTorch",      icon: "devicon-pytorch-original" }
+      - { name: "TensorFlow",   icon: "devicon-tensorflow-original" }
+      - { name: "scikit-learn", icon: "devicon-scikitlearn-plain" }
+      - { name: "Pandas",       icon: "devicon-pandas-plain" }
+      - { name: "NumPy",        icon: "devicon-numpy-plain" }
+      - { name: "matplotlib",   icon: "devicon-matplotlib-plain" }
+      - { name: "Jupyter",      icon: "devicon-jupyter-plain" }
+      - { name: "LangGraph" }
+      - { name: "llama.cpp" }
+      - { name: "LM Studio" }
+      - { name: "vLLM" }
+      - { name: "Hugging Face" }
 
-  - name: "Tools & Libs"
+  - name: "Tools & Platforms"
     icon: "🛠️"
     skills:
-      - { name: "Git",          level: 85, icon: "devicon-git-plain" }
-      - { name: "Pygame",       level: 80, icon: "devicon-python-plain" }
-      - { name: "PyQt5",        level: 72, icon: "devicon-python-plain" }
-      - { name: "Playwright",   level: 70, icon: "devicon-python-plain" }
-      - { name: "pytesseract",  level: 75, icon: "devicon-python-plain" }
-      - { name: "MySQL",        level: 100, icon: "devicon-mysql-plain" }
-      - { name: "Docker",        level: 80, icon: "devicon-docker-plain" }
-      - { name: "Docker sandboxes", level: 80, icon: "devicon-dockersbx-plain" }
-      - { name: "Pi Harness", level: 85, icon: "devicon-piharness-plain" }
-      - { name: "Tailscale", level: 70, icon: "devicon-tailscale-plain" }
+      - { name: "Git",              icon: "devicon-git-plain" }
+      - { name: "Docker",           icon: "devicon-docker-plain" }
+      - { name: "Docker Sandboxes", icon: "devicon-docker-plain" }
+      - { name: "Android Studio",   icon: "devicon-androidstudio-plain" }
+      - { name: "Unity",            icon: "devicon-unity-plain" }
+      - { name: "Pi Harness" }
+      - { name: "Tailscale" }
+      - { name: "Cloudflare Tunnels", icon: "devicon-cloudflare-plain" }
+      - { name: "Wireshark" }
+      - { name: "Playwright" }
+      - { name: "Pygame" }
+      - { name: "PyQt5" }
+      - { name: "pytesseract" }
 
   - name: "Web"
     icon: "🌐"
     skills:
-      - { name: "PHP",      level: 85, icon: "devicon-php-plain" }
-      - { name: "HTML",     level: 75, icon: "devicon-html5-plain" }
-      - { name: "CSS",      level: 75, icon: "devicon-css3-plain" }
-      - { name: "JS",   level: 80, icon: "devicon-javascript-plain" }
-      - { name: "Jekyll",   level: 80, icon: "devicon-jekyll-plain" }
-      - { name: "XAMPP",    level: 85, icon: "devicon-apache-plain" }
+      - { name: "Jekyll", icon: "devicon-jekyll-plain" }
+      - { name: "XAMPP",  icon: "devicon-apache-plain" }

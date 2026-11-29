@@ -7,7 +7,7 @@ tags: ["Python", "BackTrader", "Trading Strategies", "Optimization", "Finance"]
 icon: "📈"
 status: "Completed"
 featured: false
-github: "https://github.com/tomcampbelloulton/Algorithmic-Trading-Strategies"
+private_note: "Private repository - code available on request"
 ---
 
 ## Overview

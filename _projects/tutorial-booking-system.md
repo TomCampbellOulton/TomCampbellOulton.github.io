@@ -7,7 +7,7 @@ tags: ["PHP", "MySQL", "HTML", "CSS", "Web Development"]
 icon: "📅"
 status: "Completed"
 featured: false
-github: "https://github.com/tomcampbelloulton/Tutorial-Booking-System"
+private_note: "Private repository - code available on request"
 ---
 
 ## Overview

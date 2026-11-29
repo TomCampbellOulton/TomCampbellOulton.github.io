@@ -2,7 +2,7 @@
 layout: project
 title: "Example Security System"
 description: "A multi-camera facial recognition security system that distinguishes friendly from unknown faces, records intrusions, and notifies the owner."
-date: 2025-01-01
+date: 2025-08-01
 tags: ["Python", "Computer Vision", "Face Recognition", "AI"]
 icon: "🔒"
 status: "In Progress"

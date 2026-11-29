@@ -1,0 +1,38 @@
+{% assign job = include.job %}
+<div class="timeline-item {% if job.current %}current{% endif %} {% if include.compact %}timeline-item--compact{% endif %} reveal">
+  <div class="timeline-item__header">
+    <span class="timeline-item__org">{{ job.company }}</span>
+    <span class="timeline-item__period">{{ job.period }}</span>
+  </div>
+  <p class="timeline-item__role">
+    {{ job.role }}
+    <span class="type-pill {{ job.type }}">{{ job.type | capitalize }}</span>
+  </p>
+  <p class="timeline-item__meta">{{ job.icon }} {{ job.location }}</p>
+  <p class="timeline-item__desc">{{ job.description }}</p>
+
+  {% unless include.compact %}
+    {% if job.highlights %}
+      <ul class="timeline-item__highlights">
+        {% for h in job.highlights %}<li>{{ h }}</li>{% endfor %}
+      </ul>
+    {% endif %}
+
+    {% if job.tech %}
+      <div class="timeline-item__chips">
+        {% for t in job.tech %}<span class="tag">{{ t }}</span>{% endfor %}
+      </div>
+    {% endif %}
+  {% endunless %}
+
+  {% if job.page or job.link %}
+    <div class="timeline-item__links">
+      {% if job.page %}
+        <a href="{{ site.baseurl }}{{ job.page }}" class="btn btn-primary btn-sm">Read more →</a>
+      {% endif %}
+      {% if job.link %}
+        <a href="{{ job.link.url }}" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">{{ job.link.label }}</a>
+      {% endif %}
+    </div>
+  {% endif %}
+</div>

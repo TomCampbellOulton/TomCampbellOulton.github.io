@@ -2,7 +2,7 @@
 layout: project
 title: "Financial Display"
 description: "A visual spending analyser that generates colour-coded pie charts breaking down where your money goes, built from your bank export files."
-date: 2025-01-01
+date: 2025-08-01
 tags: ["Python", "Data Visualisation", "Finance", "matplotlib"]
 icon: "📊"
 status: "Completed"

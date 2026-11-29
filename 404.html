@@ -1,13 +1,34 @@
 ---
-layout: 404
+layout: default
+title: "Page Not Found"
 permalink: /404.html
-custom_stylesheet: "/assets/css/404_page_style.css"
+sitemap: false
 ---
 
-<main id="intro">
-  <h2>
-    Oops! Page Not Found <span class="emoji">🧭</span>
-  </h2>
-  <p>The page you are looking for does not exist.</p>
-  <p><a href="/">Return to Homepage</a></p>
-</main>
+<section class="page-hero not-found">
+  <div class="container">
+    <p class="section-label page-hero__eyebrow">Error 404</p>
+    <h1 class="page-hero__title">Page not found <span aria-hidden="true">🧭</span></h1>
+    <p class="page-hero__desc">
+      The page you're looking for doesn't exist, or it may have moved.
+    </p>
+    <div class="hero__actions" style="justify-content:center; margin-top:1.5rem;">
+      <a href="{{ site.baseurl }}/" class="btn btn-primary">Back to Home</a>
+      <a href="{{ site.baseurl }}/projects/" class="btn btn-outline">Browse Projects</a>
+    </div>
+  </div>
+</section>
+
+<div class="container not-found__code" aria-hidden="true">
+  <div class="code-window">
+    <div class="code-window__bar">
+      <span class="code-window__fname">router.py</span>
+    </div>
+    <div class="code-window__body">
+<pre><span class="kw">raise</span> <span class="cl">PageNotFoundError</span>(
+    path=<span class="st">"{{ page.url }}"</span>,
+    suggestion=<span class="st">"try the home page"</span>
+)</pre>
+    </div>
+  </div>
+</div>

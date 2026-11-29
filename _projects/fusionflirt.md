@@ -6,7 +6,7 @@ date: 2024-01-01
 tags: ["HTML", "CSS", "PHP", "MySQL", "Python", "Full-Stack", "Web"]
 icon: "💘"
 status: "Completed"
-featured: true
+featured: false
 github: "https://github.com/tomcampbelloulton/FusionFlirt"
 youtube: "Gi9kFUaPyi0"
 ---

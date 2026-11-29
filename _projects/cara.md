@@ -2,7 +2,7 @@
 layout: project
 title: "CARA - Virtual Assistant"
 description: "A personal virtual assistant for managing daily tasks - music playback, alarms, reminders, and more. Powered by the OpenAI API."
-date: 2025-01-01
+date: 2024-06-01
 tags: ["Python", "OpenAI API", "Automation"]
 icon: "🤖"
 status: "In Progress"

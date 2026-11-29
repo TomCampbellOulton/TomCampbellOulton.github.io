@@ -2,12 +2,12 @@
 layout: project
 title: "This Portfolio Website"
 description: "A modern, fast, and elegant portfolio built with Jekyll, vanilla JavaScript, and CSS - designed and refined iteratively with Claude AI to showcase projects, skills, and experience."
-date: 2026-01-01
+date: 2025-08-01
 tags: ["Jekyll", "JavaScript", "CSS", "Web Design", "Static Site Generation", "Vibe-Coded"]
 icon: "🌐"
 status: "Completed"
-featured: true
-github: "https://github.com/tomcampbelloulton/portfolio"
+featured: false
+github: "https://github.com/TomCampbellOulton/TomCampbellOulton.github.io"
 ---
 
 ## Overview
@@ -102,17 +102,17 @@ This collaborative workflow meant you could see changes immediately, request adj
 - **Scroll Reveals** - content fades in as it enters the viewport
 - **Staggered Delays** - elements cascade into view with timing
 - **Hover States** - cards lift slightly, links underline smoothly
-- **Loading Indicators** - skill bar fills smooth transition
 
 ## Project Structure
 
 ```
-portfolio/
+TomCampbellOulton.github.io/
 ├-- _data/
 │   ├-- skills.yml
 │   ├-- experience.yml
 │   ├-- education.yml
-│   └-- certifications.yml
+│   ├-- certifications.yml
+│   └-- cfi.yml
 ├-- _layouts/
 │   ├-- default.html
 │   ├-- page.html
@@ -120,17 +120,16 @@ portfolio/
 ├-- _includes/
 │   ├-- header.html
 │   ├-- footer.html
-│   └-- ...
+│   ├-- skills.html
+│   └-- experience-item.html
+├-- _projects/          (one markdown file per project)
+├-- _sass/              (variables, base, components, layouts)
 ├-- assets/
-│   ├-- css/
-│   │   ├-- styles.css (main)
-│   │   ├-- projects.css
-│   │   ├-- about.css
-│   │   └-- 404_page_style.css
-│   └-- js/
-│       └-- main.js
-├-- [project markdown files]
-└-- index.md
+│   ├-- css/main.scss
+│   └-- js/main.js
+├-- experience/vec.md
+├-- certifications/cfi.html
+└-- index.html
 ```
 
 ## Key Optimisations

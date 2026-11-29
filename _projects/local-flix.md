@@ -2,7 +2,7 @@
 layout: project
 title: "Local-Flix - Personal Video Player"
 description: "A Netflix-style desktop video player for your local collection - auto-fetches cover art, descriptions, and genres from TMDB API with a polished PyQt5 interface."
-date: 2025-01-01
+date: 2025-08-01
 tags: ["Python", "PyQt5", "Desktop App", "API Integration", "Vibe-Coded"]
 icon: "🎬"
 status: "Completed"

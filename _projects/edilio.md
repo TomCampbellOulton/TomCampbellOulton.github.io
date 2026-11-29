@@ -2,7 +2,7 @@
 layout: project
 title: "Project Edilio - Financial Assistant"
 description: "A Python tool that consolidates banking documents into a single clean view, accurately tracking spending, income, refunds, and transfers without double-counting."
-date: 2025-01-01
+date: 2025-03-01
 tags: ["Python", "Finance", "Automation"]
 icon: "💰"
 status: "In Progress"

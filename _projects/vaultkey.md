@@ -6,7 +6,7 @@ date: 2025-03-29
 tags: ["JavaScript", "Browser Extension", "Security", "Chromium", "Vibe-Coded"]
 icon: "🔐"
 status: "In Progress"
-featured: true
+featured: false
 github: "https://github.com/tomcampbelloulton/VaultKey"
 ai_assisted: true
 ai_credits: "Built in collaboration with Claude AI (Anthropic)"

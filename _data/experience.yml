@@ -1,5 +1,79 @@
 # _data/experience.yml
 # ================================================================
+# type: internship | role | society | volunteer
+#   volunteer entries are shown separately, below the main roles
+# page: optional link to a detail page on this site
+# link: optional external link { label, url }
+# ================================================================
+
+- company:   "VEC"
+  role:      "Software and Data Science Intern"
+  period:    "Jun 2026 - Present"
+  location:  "Liverpool, UK"
+  type:      "internship"
+  current:   true
+  icon:      "🥽"
+  page:      "/experience/vec/"
+  description: >
+    Full-time from June to September 2026, and part-time (1 day a week)
+    since October 2026. I build smart glasses applications, run local AI
+    infrastructure, and work on deploying AI assistants to robots.
+  highlights:
+    - "Built many smart glasses apps, including 3D scene reconstruction, healthcare tools, and a zoom-and-read-aloud app for people with low vision or dyslexia"
+    - "Set up and managed a local LLM server: over 30 days of continuous uptime with zero crashes, processing hundreds of millions of tokens"
+    - "Benchmarked over 100 speech-to-text models on a custom dataset recorded with the glasses' own microphone"
+    - "Diagnosed a system-critical bug in the RayNeo X3 Pro smart glasses; RayNeo confirmed the root cause and shipped a fix"
+    - "Gave a workshop on local LLMs and wrote a ~650-slide deep-dive guide"
+  tech: ["Kotlin", "Android Studio", "Unity", "Python", "llama.cpp", "Docker", "Wireshark", "Tailscale", "Cloudflare Tunnels"]
+
+- company:   "Mersey Student Capital"
+  role:      "Investment Research Analyst - Technology Sector"
+  period:    "Aug 2026 - Present"
+  location:  "Liverpool, UK"
+  type:      "society"
+  current:   true
+  icon:      "📈"
+  description: >
+    A student-run investment fund. We research and select stocks, then
+    invest accordingly. I cover the technology sector.
+  highlights:
+    - "Research and pitch technology-sector stocks for the fund's portfolio"
+    - "Currently working towards CFI's Financial Modeling & Valuation Analyst (FMVA) certification"
+  tech: ["Equity Research", "Financial Modelling", "Valuation", "Excel"]
+
+- company:   "Computer Science Society (CompSoc)"
+  role:      "Secretary"
+  period:    "Aug 2026 - Present"
+  location:  "University of Liverpool"
+  type:      "society"
+  current:   true
+  icon:      "🖥️"
+  description: >
+    Secretary of the University of Liverpool's Computer Science Society.
+  tech: ["Leadership", "Organisation", "Communication"]
+
+- company:   "KentMapsOnline"
+  role:      "Web Developer"
+  period:    "Feb 2026 - Jul 2026"
+  location:  "Remote / UK"
+  type:      "internship"
+  current:   false
+  icon:      "🗺️"
+  link:
+    label:   "KMO-Dev-Build repository"
+    url:     "https://github.com/TomCampbellOulton/KMO-Dev-Build"
+  description: >
+    Continued development of the KentMapsOnline platform, focusing on
+    static site generation and performance optimisation. I still
+    contribute occasionally as a volunteer.
+  highlights:
+    - "Built and maintained the site using Jekyll and the Chirpy theme"
+    - "Improved site structure and maintainability"
+    - "Wrote a contributor cheat sheet covering post structure and site features"
+  tech: ["Jekyll", "HTML", "CSS"]
+
+# -- Volunteering ---------------------------------------------------
+
 - company:   "KentMapsOnline"
   role:      "Web Developer (Volunteer)"
   period:    "Apr 2021 - Oct 2021"
@@ -15,25 +89,10 @@
     - "Collaborated on a live project over a 6-month period"
   tech: ["HTML", "CSS"]
 
-- company:   "Simon Langton Grammar School for Boys - Mathematics Department"
-  role:      "Student Mentor"
-  period:    "Feb 2022 - Feb 2023"
-  location:  "Simon Langton Grammar School for Boys, Canterbury, UK"
-  type:      "volunteer"
-  current:   false
-  icon:      "📊"
-  description: >
-    Supported younger students with mathematics topics, helping reinforce
-    core concepts and exam preparation skills.
-  highlights:
-    - "Mentored students in Years 7-9 over a 12-month period"
-    - "Provided one-to-one support sessions"
-  tech: ["Mathematics", "Problem Solving"]
-
 - company:   "Simon Langton Grammar School for Boys - Computer Science Department"
   role:      "Student Mentor & Club Founder"
   period:    "Oct 2023 - Apr 2024"
-  location:  "Simon Langton Grammar School for Boys, Canterbury, UK"
+  location:  "Canterbury, UK"
   type:      "volunteer"
   current:   false
   icon:      "🤖"
@@ -46,33 +105,17 @@
     - "Improved student confidence and engagement in programming"
   tech: ["Python", "Scratch", "General Programming"]
 
-- company:   "KentMapsOnline"
-  role:      "Web Developer"
-  period:    "Feb 2026 - Jul 2026"
-  location:  "Remote / UK"
-  type:      "internship"
-  current:   true
-  icon:      "💼"
+- company:   "Simon Langton Grammar School for Boys - Mathematics Department"
+  role:      "Student Mentor"
+  period:    "Feb 2022 - Feb 2023"
+  location:  "Canterbury, UK"
+  type:      "volunteer"
+  current:   false
+  icon:      "📊"
   description: >
-    Continuing development of the KentMapsOnline platform, focusing on
-    static site generation and performance optimisation.
+    Supported younger students with mathematics topics, helping reinforce
+    core concepts and exam preparation skills.
   highlights:
-    - "Built and maintained site using Jekyll and Chirpy theme"
-    - "Improved site structure and maintainability"
-  tech: ["Jekyll", "HTML", "CSS"]
-
-- company:   "VEC"
-  role:      "Software Engineer Intern"
-  period:    "June 2026 - September 2026"
-  location:  "Liverpool"
-  type:      "internship"
-  current:   true
-  icon:      "💼"
-  description: >
-    Discovering applications of emerging technologies, focusing on Smart
-    Glasses and local AI workflows
-  highlights:
-    - "Built extensive software for smart glasses"
-    - "Created variety of benchmarks for Speech To Text models"
-    - "Designed benchmarks for local LLM models"
-  tech: ["Android Studio", "Kotlin", "Unity", "Python", "llama cpp", "Rust"]
+    - "Mentored students in Years 7-9 over a 12-month period"
+    - "Provided one-to-one support sessions"
+  tech: ["Mathematics", "Problem Solving"]

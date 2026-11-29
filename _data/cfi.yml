@@ -1,0 +1,72 @@
+# _data/cfi.yml
+# CFI courses completed towards the FMVA (Financial Modeling & Valuation Analyst).
+# To add one: drop the PDF into assets/files/certificates/cfi/ and add an entry below.
+courses:
+  - name: "Financial Analysis Fundamentals"
+    date: 2026-10-15
+    credential_id: "197383122"
+    file: "/assets/files/certificates/cfi/financial-analysis-fundamentals.pdf"
+  - name: "Financial Modeling Guidelines"
+    date: 2026-10-16
+    credential_id: "197484909"
+    file: "/assets/files/certificates/cfi/financial-modeling-guidelines.pdf"
+  - name: "Introduction to 3-Statement Modeling"
+    date: 2026-10-17
+    credential_id: "197518613"
+    file: "/assets/files/certificates/cfi/introduction-to-3-statement-modeling.pdf"
+  - name: "3-Statement Modeling"
+    date: 2026-10-18
+    credential_id: "197565537"
+    file: "/assets/files/certificates/cfi/3-statement-modeling.pdf"
+  - name: "Auditing and Balancing a 3-Statement Model"
+    date: 2026-10-19
+    credential_id: "197656052"
+    file: "/assets/files/certificates/cfi/auditing-and-balancing-a-3-statement-model.pdf"
+  - name: "Operational Modeling"
+    date: 2026-11-17
+    credential_id: "200723752"
+    file: "/assets/files/certificates/cfi/operational-modeling.pdf"
+  - name: "DCF Valuation Modeling"
+    date: 2026-11-23
+    credential_id: "201386494"
+    file: "/assets/files/certificates/cfi/dcf-valuation-modeling.pdf"
+  - name: "Introduction to Business Valuation"
+    date: 2026-11-23
+    credential_id: "201362082"
+    file: "/assets/files/certificates/cfi/introduction-to-business-valuation.pdf"
+  - name: "Applied DCF Valuation Modeling"
+    date: 2026-11-24
+    credential_id: "201472278"
+    file: "/assets/files/certificates/cfi/applied-dcf-valuation-modeling.pdf"
+  - name: "Comparable Valuation Fundamentals"
+    date: 2026-11-24
+    credential_id: "201526994"
+    file: "/assets/files/certificates/cfi/comparable-valuation-fundamentals.pdf"
+  - name: "Excel Data Visualization and Dashboards"
+    date: 2026-11-25
+    credential_id: "201616057"
+    file: "/assets/files/certificates/cfi/excel-data-visualization-and-dashboards.pdf"
+  - name: "Forecasting Techniques"
+    date: 2026-11-25
+    credential_id: "201566787"
+    file: "/assets/files/certificates/cfi/forecasting-techniques.pdf"
+  - name: "Professional Ethics"
+    date: 2026-11-25
+    credential_id: "201643188"
+    file: "/assets/files/certificates/cfi/professional-ethics.pdf"
+  - name: "Scenario & Sensitivity Analysis"
+    date: 2026-11-25
+    credential_id: "201578475"
+    file: "/assets/files/certificates/cfi/scenario-sensitivity-analysis.pdf"
+  - name: "PowerPoint & Pitchbooks"
+    date: 2026-11-26
+    credential_id: "201704854"
+    file: "/assets/files/certificates/cfi/powerpoint-pitchbooks.pdf"
+  - name: "Normalizing Income Statements"
+    date: 2026-11-28
+    credential_id: "201882129"
+    file: "/assets/files/certificates/cfi/normalizing-income-statements.pdf"
+  - name: "Communication and Presentation Skills for Finance Professionals"
+    date: 2026-11-29
+    credential_id: "201933263"
+    file: "/assets/files/certificates/cfi/communication-and-presentation-skills-for-finance-professionals.pdf"

@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Certifications
-description: "Professional qualifications, courses, and awards I've earned - from cloud computing to leadership."
+description: "Professional qualifications, courses, and awards I've earned - from financial modelling to leadership."
 permalink: /certifications/
 ---
 
@@ -10,7 +10,7 @@ permalink: /certifications/
     <p class="section-label page-hero__eyebrow reveal">Credentials</p>
     <h1 class="page-hero__title reveal delay-1">Certifications &amp; Awards</h1>
     <p class="page-hero__desc reveal delay-2">
-      Professional qualifications, courses, and awards I've earned - from cloud computing to leadership.
+      Professional qualifications, courses, and awards I've earned - from financial modelling to leadership.
     </p>
   </div>
 </section>
@@ -44,12 +44,24 @@ permalink: /certifications/
           <p class="cert-card__issuer">{{ cert.issuer }}</p>
           <p class="cert-card__desc">{{ cert.description }}</p>
 
+          {% if cert.courses %}
+            {% assign course_list = site.data[cert.courses].courses %}
+            <p class="cert-card__progress">
+              {% if cert.status %}<span class="project-card__status in-progress">{{ cert.status }}</span>{% endif %}
+              <strong>{{ course_list.size }}</strong> courses completed
+            </p>
+          {% endif %}
+
           <div class="cert-card__footer">
             <span class="cert-card__date">
-              Issued {{ cert.date }}
+              {% if cert.status %}{{ cert.date }}{% else %}Issued {{ cert.date }}{% endif %}
               {% if cert.expiry %} · Expires {{ cert.expiry }}{% endif %}
             </span>
-            {% if cert.verify_url and cert.verify_url != "" %}
+            {% if cert.page %}
+              <a href="{{ site.baseurl }}{{ cert.page }}" class="cert-card__verify">
+                View all certificates →
+              </a>
+            {% elsif cert.verify_url and cert.verify_url != "" %}
               <a href="{{ cert.verify_url }}" target="_blank" rel="noopener"
                  class="cert-card__verify" aria-label="Verify {{ cert.name }} credential">
                 Verify

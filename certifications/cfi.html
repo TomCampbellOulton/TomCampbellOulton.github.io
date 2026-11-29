@@ -1,0 +1,48 @@
+---
+layout: default
+title: "CFI Certificates"
+description: "Every Corporate Finance Institute course I've completed on the way to the Financial Modeling & Valuation Analyst (FMVA) certification."
+permalink: /certifications/cfi/
+---
+
+{% assign courses = site.data.cfi.courses | sort: "date" | reverse %}
+
+<section class="page-hero">
+  <div class="container">
+    <p class="section-label page-hero__eyebrow reveal">Credentials · Corporate Finance Institute</p>
+    <h1 class="page-hero__title reveal delay-1">FMVA - Work in Progress</h1>
+    <p class="page-hero__desc reveal delay-2">
+      I'm working towards CFI's <strong>Financial Modeling &amp; Valuation Analyst (FMVA)</strong>
+      certification. So far I've completed <strong>{{ courses.size }} courses</strong>.
+      Each one is listed below with its certificate.
+    </p>
+  </div>
+</section>
+
+<div class="container section" style="padding-top:2.5rem;">
+
+  <ol class="course-list stagger">
+    {% for c in courses %}
+      <li class="course-item reveal">
+        <span class="course-item__num">{{ courses.size | minus: forloop.index0 }}</span>
+        <div class="course-item__body">
+          <h2 class="course-item__title">{{ c.name }}</h2>
+          <p class="course-item__meta">
+            Completed {{ c.date | date: "%-d %B %Y" }} · Credential ID {{ c.credential_id }}
+          </p>
+        </div>
+        {% if c.file %}
+          <a href="{{ site.baseurl }}{{ c.file }}" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">
+            Certificate
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+          </a>
+        {% endif %}
+      </li>
+    {% endfor %}
+  </ol>
+
+  <p style="text-align:center; margin-top:2.5rem;" class="reveal">
+    <a href="{{ site.baseurl }}/certifications/" class="btn btn-outline">← All Certifications</a>
+  </p>
+
+</div>

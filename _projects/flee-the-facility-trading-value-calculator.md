@@ -2,7 +2,7 @@
 layout: project
 title: "Flee The Facility - Trading Calculator"
 description: "A web scraper and inventory calculator for the Roblox game Flee The Facility, with a normalised database and a future stock-predictor planned."
-date: 2026-01-01
+date: 2025-11-01
 tags: ["Python", "Web Scraping", "SQLite", "Automation", "Game Tools"]
 icon: "🏃"
 status: "In Progress"

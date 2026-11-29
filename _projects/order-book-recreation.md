@@ -7,7 +7,7 @@ tags: ["Python", "Market Microstructure", "Data Structures", "Finance"]
 icon: "📊"
 status: "Completed"
 featured: false
-github: "https://github.com/tomcampbelloulton/Order-Book-Reconstruction"
+private_note: "Private repository - code available on request"
 ---
 
 ## Overview

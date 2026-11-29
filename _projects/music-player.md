@@ -2,7 +2,7 @@
 layout: project
 title: "Music Player - Spotify Alternative"
 description: "A fully-featured desktop music player for local audio files with real-time synced lyrics, AI-powered recommendations, and custom playlist management."
-date: 2025-01-01
+date: 2025-08-01
 tags: ["Python", "Desktop App", "Music", "API Integration", "Vibe-Coded"]
 icon: "🎵"
 status: "Completed"

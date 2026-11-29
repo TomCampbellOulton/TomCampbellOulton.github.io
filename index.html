@@ -36,7 +36,7 @@ title: Home
           I'm a&nbsp;
           <span class="hero__typed"
                 id="typed"
-                data-phrases='["CS &amp; AI Student","Machine Learning Engineer","Open Source Contributor","Problem Solver"]'></span>
+                data-phrases='["CS &amp; AI Student","Software &amp; Data Science @ VEC","LLM Builder","Investment Research Analyst"]'></span>
           <span class="hero__cursor" aria-hidden="true">|</span>
         </p>
 
@@ -94,7 +94,7 @@ title: Home
 <span class="cm"># Building cool things since 2019</span>
 <span class="kw">class</span> <span class="cl">{{ site.author.name | split: " " | first }}</span>(<span class="cl">Student</span>):
     degree = <span class="st">"CS &amp; AI"</span>
-    year   = <span class="st">"2nd Year"</span>
+    year   = <span class="st">"3rd Year"</span>
     skills = [<span class="cl">AI</span>, <span class="cl">WebDev</span>]
 
     <span class="kw">def</span> <span class="fn">solve</span>(self, problem):
@@ -132,7 +132,7 @@ title: Home
     </div>
 
     <div class="featured__grid stagger">
-      {% assign featured = site.projects | where: "featured", true | default: empty | sort: "date" | reverse %}
+      {% assign featured = site.projects | where: "featured", true | sort: "featured_order" %}
       {% for project in featured limit: 6 %}
         <div class="project-card-wrap reveal">
           <article class="project-card">
@@ -189,6 +189,55 @@ title: Home
 </section>
 
 
+<!-- ═══════════════════════════════════════════════ HIGHLIGHTS -->
+<section class="highlights section" aria-labelledby="highlights-heading">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-label reveal">Highlights</p>
+      <h2 class="section-title reveal delay-1" id="highlights-heading">Experience</h2>
+    </div>
+
+    <div class="stats-strip highlights__stats reveal">
+      <div class="stat-chip">
+        <span class="stat-chip__num">30+ days</span>
+        <span class="stat-chip__lbl">LLM server uptime, zero crashes</span>
+      </div>
+      <div class="stat-chip">
+        <span class="stat-chip__num">100+</span>
+        <span class="stat-chip__lbl">Speech-to-text models benchmarked</span>
+      </div>
+      <div class="stat-chip">
+        <span class="stat-chip__num">~650</span>
+        <span class="stat-chip__lbl">Slides in my local-LLM guide</span>
+      </div>
+      <div class="stat-chip">
+        <span class="stat-chip__num">{{ site.data.cfi.courses | size }}</span>
+        <span class="stat-chip__lbl">CFI finance certificates</span>
+      </div>
+    </div>
+
+    <div class="highlights__grid">
+      {% assign current_roles = site.data.experience | where: "current", true %}
+      {% for job in current_roles %}
+        <article class="highlight-card reveal">
+          <p class="highlight-card__period">{{ job.period }}</p>
+          <h3 class="highlight-card__org"><span aria-hidden="true">{{ job.icon }}</span> {{ job.company }}</h3>
+          <p class="highlight-card__role">{{ job.role }}</p>
+          <p class="highlight-card__desc">{{ job.description }}</p>
+          {% if job.page %}
+            <a href="{{ site.baseurl }}{{ job.page }}" class="btn btn-primary btn-sm">Read more →</a>
+          {% endif %}
+        </article>
+      {% endfor %}
+    </div>
+
+    <div style="text-align:center; margin-top:2rem;" class="reveal">
+      <a href="{{ site.baseurl }}/about/" class="btn btn-outline">Full Experience</a>
+    </div>
+  </div>
+</section>
+
+
 <!-- ════════════════════════════════════════════════ ABOUT STRIP -->
 <section class="about-strip section" aria-labelledby="about-heading">
   <div class="container">
@@ -212,9 +261,9 @@ title: Home
         <p style="margin-top:1rem; max-width:52ch;">
           I'm a {{ site.author.year }} {{ site.author.degree }} student at
           {{ site.author.university }}, passionate about machine learning,
-          AI systems, and clean, thoughtful software. When I'm not studying,
-          I'm building projects, contributing to open source, or running
-          workshops for the university AI society.
+          LLMs, and clean, thoughtful software. I'm a Software and Data Science
+          Intern at VEC, Secretary of CompSoc, and a tech-sector Investment
+          Research Analyst for Mersey Student Capital.
         </p>
 
         <ul class="about-strip__facts">
@@ -244,42 +293,7 @@ title: Home
       <h2 class="section-title reveal delay-1" id="skills-heading">Skills &amp; Technologies</h2>
     </div>
 
-    <!-- Tabs -->
-    <div class="skill-tabs reveal delay-2">
-      {% for cat in site.data.skills.categories %}
-        <button class="skill-tab {% if forloop.first %}active{% endif %}"
-                data-tab="{{ cat.name }}"
-                aria-controls="skills-{{ cat.name | slugify }}"
-                aria-selected="{% if forloop.first %}true{% else %}false{% endif %}">
-          {{ cat.icon }} {{ cat.name }}
-        </button>
-      {% endfor %}
-    </div>
-
-    <!-- Panels -->
-    {% for cat in site.data.skills.categories %}
-      <div class="skill-panel {% if forloop.first %}active{% endif %}"
-           data-tab="{{ cat.name }}"
-           id="skills-{{ cat.name | slugify }}"
-           role="tabpanel">
-        {% for skill in cat.skills %}
-          <div class="skill-item reveal">
-            <div class="skill-item__header">
-              <span class="skill-item__name">
-                <i class="{{ skill.icon }} colored" aria-hidden="true"></i>
-                {{ skill.name }}
-              </span>
-              <span class="skill-item__pct">{{ skill.level }}%</span>
-            </div>
-            <div class="skill-item__track">
-              <div class="skill-item__bar" data-level="{{ skill.level }}" role="progressbar"
-                   aria-valuenow="{{ skill.level }}" aria-valuemin="0" aria-valuemax="100"
-                   aria-label="{{ skill.name }} proficiency {{ skill.level }}%"></div>
-            </div>
-          </div>
-        {% endfor %}
-      </div>
-    {% endfor %}
+    {% include skills.html %}
 
   </div>
 </section>

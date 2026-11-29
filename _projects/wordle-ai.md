@@ -2,12 +2,12 @@
 layout: project
 title: "Wordle AI"
 description: "An AI solver for an extended 14,885-word version of Wordle, using information theory and neural approaches to minimise guesses."
-date: 2025-01-01
+date: 2025-07-01
 tags: ["Python", "AI", "PyTorch", "Information Theory", "NLP"]
 icon: "🟩"
 status: "Completed"
 featured: false
-github: "https://github.com/tomcampbelloulton/Worlde-AI"
+github: "https://github.com/TomCampbellOulton/Wordle-AI"
 ---
 
 ## Overview
