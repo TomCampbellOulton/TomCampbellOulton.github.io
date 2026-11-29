@@ -9,6 +9,14 @@
   current:     true
   icon:        "🎓"
   modules:
+    # 3rd year
+    - "Honours Year Computer Science Project (COMP390)"
+    - "Big Data Analytics"
+    - "Quantum Computing and Security"
+    - "Knowledge Representation and Reasoning"
+    # 1st and 2nd year
+    - "Advanced Artificial Intelligence"
+    - "Introduction to Data Science"
     - "Programming Language Paradigms"
     - "Designing Systems for the Digital Society"
     - "Data Structures and Algorithms"
@@ -17,7 +25,7 @@
     - "Analytic Techniques for Computer Science"
     - "Object-Oriented Programming"
     - "Computer Systems"
-    - "Software Engineerin I"
+    - "Software Engineering I"
     - "Database Development"
     - "Planning your Career"
     - "Complexity of Algorithms"
