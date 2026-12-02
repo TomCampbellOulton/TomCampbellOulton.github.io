@@ -47,14 +47,15 @@ permalink: /certifications/
           {% if cert.courses %}
             {% assign course_list = site.data[cert.courses].courses %}
             <p class="cert-card__progress">
-              {% if cert.status %}<span class="project-card__status in-progress">{{ cert.status }}</span>{% endif %}
+              {% if cert.status %}<span class="project-card__status {{ cert.status_class | default: 'in-progress' }}">{{ cert.status }}</span>{% endif %}
               <strong>{{ course_list.size }}</strong> courses completed
+              {% if cert.file %}· <a href="{{ site.baseurl }}{{ cert.file }}" target="_blank" rel="noopener">View certificate</a>{% endif %}
             </p>
           {% endif %}
 
           <div class="cert-card__footer">
             <span class="cert-card__date">
-              {% if cert.status %}{{ cert.date }}{% else %}Issued {{ cert.date }}{% endif %}
+              {% if cert.status and cert.status_class != "completed" %}{{ cert.date }}{% else %}Issued {{ cert.date }}{% endif %}
               {% if cert.expiry %} · Expires {{ cert.expiry }}{% endif %}
             </span>
             {% if cert.page %}

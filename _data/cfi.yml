@@ -1,5 +1,5 @@
 # _data/cfi.yml
-# CFI courses completed towards the FMVA (Financial Modeling & Valuation Analyst).
+# CFI courses completed for the FMVA (Financial Modeling & Valuation Analyst).
 # To add one: drop the PDF into assets/files/certificates/cfi/ and add an entry at the END (keep completion order).
 courses:
   - name: "Financial Analysis Fundamentals"
